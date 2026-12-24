@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-playground",
-  "productVersion": "0.1.0",
-  "updatedOn": "2026-12-24",
+  "productVersion": "0.2.0",
+  "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/playground",
   "liveUrl": "https://montri-th.github.io/playground/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/playground/",
-  "releaseTag": "20261224-r1",
+  "releaseTag": "20261225-r1",
   "delivery": {
-    "cacheTag": "?v=20261224-r1"
+    "cacheTag": "?v=20261225-r1"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,11 +40,22 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
+      "all": 574,
       "listed": 306,
       "review": 268,
-      "default": "listed"
-    }
+      "default": "all"
+    },
+    "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
+  "everyListing": {
+    "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
+    "records": 574,
+    "passTheCountRule": 306,
+    "withoutAProvince": 7,
+    "outOfTotals": 163,
+    "positionNotVerified": 0
+  },
+  "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
@@ -59,18 +70,36 @@
         "สวนหลวง ร.9"
       ],
       "brands": 16,
-      "totalBrands": 130,
-      "outlets": 22,
-      "totalOutlets": 306
+      "totalBrands": 203,
+      "listings": 22,
+      "totalListings": 411
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "venueCampus": {
+    "rule": "a listing in a mall shows every building of the mall's checked site (at the owner's request, release 0.2.0)",
+    "module": "js/shell/venue-campus.js",
+    "ownedBy": "the shared shell (citymeter-shell 0.7.8): never edited in one repository",
+    "sites": {
+      "path": "../shoppingcenter/data/venue-sites.json",
+      "from": "CityMETER · Shopping Center",
+      "count": 394,
+      "checked": [
+        "2026-11-06",
+        "2026-12-16"
+      ]
+    },
+    "buildings": "the basemap's OpenStreetMap buildings; CityMETER's own only where OpenStreetMap has none",
+    "heights": "basemap or modelled heights, for the picture: not a measurement",
+    "notDrawn": "a shop's unit inside the mall",
+    "withoutASite": "the building the mall's own point stands in"
   },
   "data": {
     "master": {
       "title": "CityMETER Playground & Family Entertainment Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "4025e561a9588663085f2c7a3ed88152236927147b9fbec73c684c14da6763a7",
-      "exportedOn": "2026-12-24",
+      "exportSha256": "585243373cea184be194438307159c0ac75984152551b62a163aa1783af84882",
+      "exportedOn": "2026-12-25",
       "rows": 574
     },
     "countRule": {
@@ -78,46 +107,57 @@
       "en": "One count per play place for children and families a source still lists, with a province; zones inside the same place are not counted again."
     },
     "files": {
-      "data/shops.json": "5a79910e081d89fff63bac8fc8eeab02b93e018dda1e5464209b4ed7b20dffbe",
-      "data/neighborhoods.geojson": "808471ceb900190928196d250bf4dff70f334847ced62b035f9857ae99cd4113",
-      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
-      "data/venue-buildings.geojson": "abb8f2264e1c82941a5ddbb273a22a0e5723456f58f49d6b915c4623e991ad1e",
-      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
-      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+      "data/shops.json": "8639e26fc1eebc74e2e58177528b37918ceff6b5f092d171fe9df2f23f808fa8",
+      "data/neighborhoods.geojson": "7a5c962fcc65af9a421c04d132b0617991f57c29fd884c376bfbe0e3d13368f5",
+      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
+      "data/venue-buildings.geojson": "5a830db2965eb6e108a73d9ca63fd4294673236e1ac897e8cdf505deaf005a73",
+      "data/brand-logos.json": "ed1ad2adca50956a0a1280c74d6a7df532b90b6e150cbc3925347d21a412a321",
+      "data/venue-logos.json": "b4753dc79c8c44c4bdfd9ea99b7225f68e81ab9e3f8d99829f153e0eb72f5ae0",
+      "assets/brand-logos.svg": "94b9a2c05a5d98873869f5aa185994f25bb00d68299801b0d120ccaa7fffcfa4",
+      "assets/venue-logos.svg": "78d3ff76c0cfb7329be1ccfeeee925c5c45a8751410355155a20523ec8bccf6c",
+      "assets/brand-logos-manifest.json": "7acb479784fc01c8223e8cd47e7049c2df8c689198beda8a8da4dc913820e3b1"
     },
     "counts": {
       "records": 574,
       "listed": 306,
+      "waiting": 268,
+      "withProvince": 567,
+      "outOfTotals": 163,
+      "placed": 269,
+      "placedBy": {
+        "venue": 230,
+        "own": 39
+      },
+      "brands": 203,
+      "listedBrands": 130,
+      "provinces": 44,
+      "venues": 133,
+      "neighbourhoods": 43,
+      "inNeighbourhoods": 103,
+      "segments": {
+        "indoor": 167,
+        "games": 101,
+        "active": 33,
+        "other": 48,
+        "hotel": 12,
+        "parks": 50
+      },
       "review": {
         "held": 86,
         "nested": 163,
         "historical": 17,
         "planned": 2
-      },
-      "listedPlaced": 248,
-      "placedBy": {
-        "venue": 209,
-        "own": 39
-      },
-      "brands": 130,
-      "provinces": 43,
-      "venues": 133,
-      "neighbourhoods": 43,
-      "listedInNeighbourhoods": 103,
-      "segments": {
-        "indoor": 107,
-        "games": 90,
-        "active": 26,
-        "other": 37,
-        "hotel": 11,
-        "parks": 35
       }
+    },
+    "sourceLinksWithheld": {
+      "line_id": 6,
+      "account_handle": 4
     },
     "checkedRange": [
       "2026-11-03",
       "2026-11-04"
     ],
-    "exportedOn": "2026-12-24"
+    "exportedOn": "2026-12-25"
   },
   "areaContext": {
     "measure": "population-age-0-14",
@@ -127,18 +167,37 @@
     "en": "Children aged 0–14 in the register",
     "rule": "context for the area, never a number of customers; no forecast; one definition per line"
   },
+  "logos": {
+    "brands": {
+      "onPage": 280,
+      "withMark": 260,
+      "ownMark": 171,
+      "markOfAnotherParty": 89,
+      "notShown": {
+        "identity_not_settled": 1,
+        "no_file_in_register": 19
+      },
+      "spriteBytes": 1959166
+    },
+    "venues": {
+      "withMark": 56,
+      "of": 133
+    },
+    "rights": "marks belong to their owners; collecting a file is not a trademark licence"
+  },
   "notPublished": [
     "telephone numbers",
     "street addresses",
+    "e-mail addresses",
+    "LINE accounts and personal accounts, also inside a source link (the site is named instead)",
     "personal names",
     "researcher notes",
-    "links into the research workspace",
-    "brand and venue logos (this release)"
+    "links into the research workspace"
   ],
   "limitations": [
     "Listings are source observations (operators' own pages and shopping centres' directories), not field-verified operating playgrounds.",
     "Coverage is what the research collected, not a census of every one of the playgrounds in Thailand.",
-    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
     "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
     "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
     "Do not infer sales, footfall, income or demand from presence."
