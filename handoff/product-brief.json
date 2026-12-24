@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-playground",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/playground",
   "liveUrl": "https://montri-th.github.io/playground/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/playground/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -94,11 +94,61 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 239,
+    "passTheCountRule": 218,
+    "confirmedByTheReviewOfPublicTenantRosters": 7,
+    "onTheVenuesReferencePoint": 234,
+    "venues": 136
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "inVenue": [
+        232,
+        239
+      ],
+      "listedInVenue": [
+        211,
+        218
+      ],
+      "venues": [
+        133,
+        136
+      ],
+      "noPoint": [
+        305,
+        301
+      ],
+      "listedNoPoint": [
+        58,
+        54
+      ],
+      "venueMarks": [
+        56,
+        58
+      ],
+      "inHoods": [
+        103,
+        105
+      ]
+    },
+    "marks": {
+      "marginLeftOut": 37,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 0
+    },
+    "byReview": 7
+  },
   "data": {
     "master": {
       "title": "CityMETER Playground & Family Entertainment Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "585243373cea184be194438307159c0ac75984152551b62a163aa1783af84882",
+      "exportSha256": "d3006489fc4fcfe2096eedc5c335ed12ff6ee04e63b72ac911b5b85ebb469294",
       "exportedOn": "2026-12-25",
       "rows": 574
     },
@@ -107,15 +157,15 @@
       "en": "One count per play place for children and families a source still lists, with a province; zones inside the same place are not counted again."
     },
     "files": {
-      "data/shops.json": "8639e26fc1eebc74e2e58177528b37918ceff6b5f092d171fe9df2f23f808fa8",
-      "data/neighborhoods.geojson": "7a5c962fcc65af9a421c04d132b0617991f57c29fd884c376bfbe0e3d13368f5",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "5a830db2965eb6e108a73d9ca63fd4294673236e1ac897e8cdf505deaf005a73",
-      "data/brand-logos.json": "ed1ad2adca50956a0a1280c74d6a7df532b90b6e150cbc3925347d21a412a321",
-      "data/venue-logos.json": "b4753dc79c8c44c4bdfd9ea99b7225f68e81ab9e3f8d99829f153e0eb72f5ae0",
-      "assets/brand-logos.svg": "94b9a2c05a5d98873869f5aa185994f25bb00d68299801b0d120ccaa7fffcfa4",
-      "assets/venue-logos.svg": "78d3ff76c0cfb7329be1ccfeeee925c5c45a8751410355155a20523ec8bccf6c",
-      "assets/brand-logos-manifest.json": "7acb479784fc01c8223e8cd47e7049c2df8c689198beda8a8da4dc913820e3b1"
+      "data/shops.json": "c8bfc189fec6834b8590eab5c9f6c9136b96e71e54b3643f736c826e103de768",
+      "data/neighborhoods.geojson": "182df6e1c453ceb94dc18d87a68697e53872231cd0cf7c5e4a6d3e430486012c",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "8c66196e8ce2a160ebd97be138a53ef9364eeff0de9efcd5d1c458d681ff87cd",
+      "data/brand-logos.json": "a89545566431a7c8d00cef74cce1333a59eb737352b1d8df8e123d49eb13f6c6",
+      "data/venue-logos.json": "ab41240fb2406950c9fb86bc1675680baf263b451a4c819303e7068feb72a7da",
+      "assets/brand-logos.svg": "ca346571dc8d8601b00c576e05d4c6152166ec198598a4b6e9288778d9cfbd6d",
+      "assets/venue-logos.svg": "9e6e9423c62ecb67e9c2c0a3dc59827f0f8fcc18322c5a9c799c49c1b963c1b9",
+      "assets/brand-logos-manifest.json": "52db6f06805470505dcb5279169fcb8fa8701309c96497cc65e10a58afaa7cae"
     },
     "counts": {
       "records": 574,
@@ -123,17 +173,17 @@
       "waiting": 268,
       "withProvince": 567,
       "outOfTotals": 163,
-      "placed": 269,
+      "placed": 273,
       "placedBy": {
-        "venue": 230,
+        "venue": 234,
         "own": 39
       },
       "brands": 203,
       "listedBrands": 130,
       "provinces": 44,
-      "venues": 133,
+      "venues": 136,
       "neighbourhoods": 43,
-      "inNeighbourhoods": 103,
+      "inNeighbourhoods": 105,
       "segments": {
         "indoor": 167,
         "games": 101,
@@ -177,11 +227,12 @@
         "identity_not_settled": 1,
         "no_file_in_register": 19
       },
-      "spriteBytes": 1959166
+      "marginLeftOut": 37,
+      "spriteBytes": 2010048
     },
     "venues": {
-      "withMark": 56,
-      "of": 133
+      "withMark": 58,
+      "of": 136
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },
