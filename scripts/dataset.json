@@ -1,0 +1,162 @@
+{
+ "registryId": "research.TH.playground",
+ "datasetKey": "playground",
+ "datasetName": "CityMETER Playground Thailand",
+ "nameTh": "สนามเด็กเล่นและศูนย์กิจกรรมครอบครัว",
+ "masterTitle": "CityMETER Playground & Family Entertainment Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_HOST_VENUES"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "listed": [
+  {
+   "count_role": [
+    "source_qualified_outlet_candidate"
+   ],
+   "operating_status": [
+    "source_listed"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "count_role",
+  "operating_status"
+ ],
+ "reviewWords": {
+  "dated_event_announcement": "historical",
+  "historical_source_location_not_current": "historical",
+  "source_label_candidate_distinct_site_unresolved": "held"
+ },
+ "segments": [
+  {
+   "key": "indoor",
+   "th": "สนามเด็กเล่นและบ้านบอล",
+   "short": "สนามเด็กเล่น",
+   "en": "Playgrounds and soft play",
+   "shortEn": "Play",
+   "when": [
+    {
+     "segment": [
+      "01 สนามเด็กเล่น/บ้านบอลในร่ม",
+      "01a สนามเด็กเล่นกลางแจ้ง/เขาวงกต",
+      "01b คาเฟ่/พื้นที่เล่นครอบครัว"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "games",
+   "th": "เกมเซ็นเตอร์",
+   "short": "เกมเซ็นเตอร์",
+   "en": "Game centres",
+   "shortEn": "Games",
+   "when": [
+    {
+     "segment": [
+      "03 เกมเซ็นเตอร์/ดิจิทัล"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "active",
+   "th": "แทรมโพลีนและแอดเวนเจอร์",
+   "short": "แอดเวนเจอร์",
+   "en": "Trampoline and adventure parks",
+   "shortEn": "Adventure",
+   "when": [
+    {
+     "segment": [
+      "02 แทรมโพลีน/แอดเวนเจอร์/เลเซอร์",
+      "Adjacent family adventure"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "parks",
+   "th": "สวนน้ำและสวนสนุก",
+   "short": "สวนน้ำ สวนสนุก",
+   "en": "Water parks and theme parks",
+   "shortEn": "Parks",
+   "when": [
+    {
+     "segment": [
+      "04 สวนสนุก/ธีมพาร์ค",
+      "05 สวนน้ำ/เล่นน้ำ",
+      "06 ชิงช้าสวรรค์"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hotel",
+   "th": "พื้นที่เล่นในโรงแรม",
+   "short": "ในโรงแรม",
+   "en": "Play areas in hotels",
+   "shortEn": "Hotels",
+   "when": [
+    {
+     "segment": [
+      "07 สิ่งอำนวยความสะดวกโรงแรม",
+      "Hotel play facilities"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "รายการอื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other listings",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "osm_element_matched"
+  ],
+  "host": [
+   "host_venue_linked"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "host_venue_linked",
+    "source_qualified_named_host_identity",
+    "host_identity_verified_no_selected_point"
+   ]
+  },
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "host_venue_linked",
+    "source_qualified_named_host_identity",
+    "host_identity_verified_no_selected_point"
+   ]
+  }
+ ],
+ "personLabel": "สนามเด็กเล่น (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a play place for children and families a source lists — not a field-verified site; a zone inside a counted place is kept as a part of it",
+ "countRuleTh": "นับหนึ่งรายการต่อสถานที่เล่นสำหรับเด็กและครอบครัวที่แหล่งยังระบุ ที่ระบุจังหวัดได้ โซนย่อยในสถานที่เดียวกันไม่นับซ้ำ",
+ "countRuleEn": "One count per play place for children and families a source still lists, with a province; zones inside the same place are not counted again.",
+ "limitations": [
+  "Listings are source observations (operators' own pages and shopping centres' directories), not field-verified operating playgrounds.",
+  "Coverage is what the research collected, not a census of every one of the playgrounds in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}

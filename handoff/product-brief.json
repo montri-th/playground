@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentType": "product-brief",
+  "productId": "citymeter-playground",
+  "productVersion": "0.1.0",
+  "updatedOn": "2026-12-24",
+  "language": "th-TH",
+  "languages": [
+    "th",
+    "en"
+  ],
+  "productName": "CityMETER · Playground",
+  "repository": "https://github.com/montri-th/playground",
+  "liveUrl": "https://montri-th.github.io/playground/",
+  "citymeterPagesUrl": "https://citymeter.pages.dev/playground/",
+  "releaseTag": "20261224-r1",
+  "delivery": {
+    "cacheTag": "?v=20261224-r1"
+  },
+  "shell": {
+    "name": "citymeter-shell",
+    "version": "0.7.7"
+  },
+  "builtFrom": {
+    "repository": "https://github.com/montri-th/opticalshops",
+    "productVersion": "0.1.9",
+    "commit": "e5bc53c002af6dfe8f55495b0e17c021c38ab008",
+    "recipe": "montri-th/CityMETER docs/new-demo/STARTER.md (archetype brand-shops)"
+  },
+  "registry": {
+    "datasetId": "research.TH.playground",
+    "datasetGroup": "Location",
+    "productDatasetId": null,
+    "codecDataset": "playground (proposal; production has no dataset of this kind yet)"
+  },
+  "request": "At the owner's request (2026-12-24): a demo web for every dataset that has a research master.",
+  "productStatement": "PRODUCT_STATEMENT.md",
+  "job": "ถ้าจะเปิดสนามเด็กเล่นที่นี่ จะอยู่ข้างใคร — see which playground brands already stand in a neighbourhood or venue before choosing a site",
+  "rowScopes": {
+    "rows": "the focused selection: pins, counters, table",
+    "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
+    "cohorts": {
+      "listed": 306,
+      "review": 268,
+      "default": "listed"
+    }
+  },
+  "firstAha": {
+    "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
+    "fixtures": {
+      "areas": [
+        "CMN-TH-0001",
+        "CMN-TH-636BC89A7A",
+        "CMN-TH-623DE3BEE5"
+      ],
+      "names": [
+        "สยาม",
+        "วงแหวนรามอินทรา",
+        "สวนหลวง ร.9"
+      ],
+      "brands": 16,
+      "totalBrands": 130,
+      "outlets": 22,
+      "totalOutlets": 306
+    },
+    "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "data": {
+    "master": {
+      "title": "CityMETER Playground & Family Entertainment Thailand — Research Master",
+      "tab": "02_STORES",
+      "exportSha256": "4025e561a9588663085f2c7a3ed88152236927147b9fbec73c684c14da6763a7",
+      "exportedOn": "2026-12-24",
+      "rows": 574
+    },
+    "countRule": {
+      "th": "นับหนึ่งรายการต่อสถานที่เล่นสำหรับเด็กและครอบครัวที่แหล่งยังระบุ ที่ระบุจังหวัดได้ โซนย่อยในสถานที่เดียวกันไม่นับซ้ำ",
+      "en": "One count per play place for children and families a source still lists, with a province; zones inside the same place are not counted again."
+    },
+    "files": {
+      "data/shops.json": "5a79910e081d89fff63bac8fc8eeab02b93e018dda1e5464209b4ed7b20dffbe",
+      "data/neighborhoods.geojson": "808471ceb900190928196d250bf4dff70f334847ced62b035f9857ae99cd4113",
+      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
+      "data/venue-buildings.geojson": "abb8f2264e1c82941a5ddbb273a22a0e5723456f58f49d6b915c4623e991ad1e",
+      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
+      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+    },
+    "counts": {
+      "records": 574,
+      "listed": 306,
+      "review": {
+        "held": 86,
+        "nested": 163,
+        "historical": 17,
+        "planned": 2
+      },
+      "listedPlaced": 248,
+      "placedBy": {
+        "venue": 209,
+        "own": 39
+      },
+      "brands": 130,
+      "provinces": 43,
+      "venues": 133,
+      "neighbourhoods": 43,
+      "listedInNeighbourhoods": 103,
+      "segments": {
+        "indoor": 107,
+        "games": 90,
+        "active": 26,
+        "other": 37,
+        "hotel": 11,
+        "parks": 35
+      }
+    },
+    "checkedRange": [
+      "2026-11-03",
+      "2026-11-04"
+    ],
+    "exportedOn": "2026-12-24"
+  },
+  "areaContext": {
+    "measure": "population-age-0-14",
+    "kind": "pack",
+    "path": "../administrativearea/data/trend/population-pack/<CODE>.json",
+    "th": "เด็กอายุ 0–14 ปีในทะเบียน",
+    "en": "Children aged 0–14 in the register",
+    "rule": "context for the area, never a number of customers; no forecast; one definition per line"
+  },
+  "notPublished": [
+    "telephone numbers",
+    "street addresses",
+    "personal names",
+    "researcher notes",
+    "links into the research workspace",
+    "brand and venue logos (this release)"
+  ],
+  "limitations": [
+    "Listings are source observations (operators' own pages and shopping centres' directories), not field-verified operating playgrounds.",
+    "Coverage is what the research collected, not a census of every one of the playgrounds in Thailand.",
+    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+    "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+    "Do not infer sales, footfall, income or demand from presence."
+  ]
+}
