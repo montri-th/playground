@@ -1,6 +1,6 @@
 {
   "name": "citymeter-playground",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "type": "module",
   "description": "CityMETER · Playground — neighbourhood-first map of playgrounds in Thailand: brands, venues and the central neighbourhood registry",
