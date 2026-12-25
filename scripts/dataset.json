@@ -14,6 +14,7 @@
   "brand": "brand_id"
  },
  "parent": "parent_outlet_id",
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "count_role": [
@@ -138,7 +139,8 @@
    "ok": [
     "host_venue_linked",
     "source_qualified_named_host_identity",
-    "host_identity_verified_no_selected_point"
+    "host_identity_verified_no_selected_point",
+    "candidate_confirmed_by_citymeter_review"
    ]
   },
   {
