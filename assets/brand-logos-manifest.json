@@ -1,6 +1,6 @@
 {
- "version": "2026-12-25-r1",
- "createdOn": "2026-12-25",
+ "version": "2026-12-26-r1",
+ "createdOn": "2026-12-26",
  "count": 260,
  "files": 212,
  "publicationBasis": {
@@ -10,7 +10,7 @@
  },
  "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, recoloured or traced, and shown without the wide blank margin some files keep round a small mark (37 files; the box shown is in the manifest, no pixel of a mark is cut); WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 154 on LDS surface-soft stone #E5E9E6, 62 on white #FFFFFF, 44 on dark #182327.",
  "renditionRule": "r5-side160-svg30000-q90-ceil12000",
- "masterExportSha256": "d3006489fc4fcfe2096eedc5c335ed12ff6ee04e63b72ac911b5b85ebb469294",
+ "masterExportSha256": "558bdc773876dde3d3d0e0e6786aaf9c4cf57534802b8f7fb8386b9b47b1b125",
  "outputs": [
   {
    "path": "assets/brand-logos.svg",

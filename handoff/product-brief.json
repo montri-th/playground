@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-playground",
-  "productVersion": "0.3.5",
-  "updatedOn": "2026-12-25",
+  "productVersion": "0.3.6",
+  "updatedOn": "2026-12-26",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/playground",
   "liveUrl": "https://montri-th.github.io/playground/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/playground/",
-  "releaseTag": "20261225-r8",
+  "releaseTag": "20261225-r9",
   "delivery": {
-    "cacheTag": "?v=20261225-r8"
+    "cacheTag": "?v=20261225-r9"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -78,11 +78,11 @@
     "rule": "a listing outside every linked mall shows the building its own point stands in (3 m at a wall), else the nearest within 25 m, said as not confirmed (at the owner's request, release 0.3.0)",
     "module": "js/shell/venue-campus.js installPlaceBuildings",
     "measured": {
-      "on": "2026-12-25",
+      "on": "2026-12-26",
       "with": "CityMETER building footprints (V4); the page asks OpenStreetMap first, so a pin may read differently there",
-      "listingsOnTheirOwnPoint": 34,
+      "listingsOnTheirOwnPoint": 33,
       "noFootprintsThereToMeasure": 0,
-      "inside": 11,
+      "inside": 10,
       "nearestUpTo5m": 0,
       "nearest5to10m": 6,
       "nearest10to25m": 8,
@@ -139,9 +139,9 @@
   },
   "venueLinks": {
     "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
-    "listings": 239,
-    "passTheCountRule": 218,
-    "confirmedByTheReviewOfPublicTenantRosters": 7,
+    "listings": 240,
+    "passTheCountRule": 219,
+    "confirmedByTheReviewOfPublicTenantRosters": 8,
     "onTheVenuesReferencePoint": 234,
     "venues": 136
   },
@@ -162,8 +162,8 @@
     "master": {
       "title": "CityMETER Playground & Family Entertainment Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "d3006489fc4fcfe2096eedc5c335ed12ff6ee04e63b72ac911b5b85ebb469294",
-      "exportedOn": "2026-12-25",
+      "exportSha256": "558bdc773876dde3d3d0e0e6786aaf9c4cf57534802b8f7fb8386b9b47b1b125",
+      "exportedOn": "2026-12-26",
       "rows": 574
     },
     "countRule": {
@@ -171,15 +171,15 @@
       "en": "One count per play place for children and families a source still lists, with a province; zones inside the same place are not counted again."
     },
     "files": {
-      "data/shops.json": "c8bfc189fec6834b8590eab5c9f6c9136b96e71e54b3643f736c826e103de768",
-      "data/neighborhoods.geojson": "182df6e1c453ceb94dc18d87a68697e53872231cd0cf7c5e4a6d3e430486012c",
-      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
-      "data/venue-buildings.geojson": "8c66196e8ce2a160ebd97be138a53ef9364eeff0de9efcd5d1c458d681ff87cd",
-      "data/brand-logos.json": "a89545566431a7c8d00cef74cce1333a59eb737352b1d8df8e123d49eb13f6c6",
-      "data/venue-logos.json": "ab41240fb2406950c9fb86bc1675680baf263b451a4c819303e7068feb72a7da",
+      "data/shops.json": "f87501d9fccdf84b7586fed0d30cd5b4a43afabe4ef39b01c979819c0b8c7372",
+      "data/neighborhoods.geojson": "0392ad62f7b5f18be373822a1a3ccfd57cb98fe32ac9630b60d83cf6b9133479",
+      "data/provinces.geojson": "366d599b4b6233b787fcd19c6dbbfedeaec112da044eb88d85feba93cc4d1ceb",
+      "data/venue-buildings.geojson": "38867a0881c2a7b54ed73a5a547cc026a8d2129c85971ad0b8550ba05c9f4b2c",
+      "data/brand-logos.json": "ee00253c1edee9d9515c5be1d949574fabdb861dca9759929239b225a3c9fc3f",
+      "data/venue-logos.json": "719729c0204f8276f040c7ae82ade513c3631eee10794772f5b3b2e1151941fc",
       "assets/brand-logos.svg": "ca346571dc8d8601b00c576e05d4c6152166ec198598a4b6e9288778d9cfbd6d",
       "assets/venue-logos.svg": "9e6e9423c62ecb67e9c2c0a3dc59827f0f8fcc18322c5a9c799c49c1b963c1b9",
-      "assets/brand-logos-manifest.json": "52db6f06805470505dcb5279169fcb8fa8701309c96497cc65e10a58afaa7cae"
+      "assets/brand-logos-manifest.json": "7ad03080de8fded3d5054affee16a51e89e596d6560d33074b7439a697dd3cd4"
     },
     "counts": {
       "records": 574,
@@ -221,7 +221,7 @@
       "2026-11-03",
       "2026-11-04"
     ],
-    "exportedOn": "2026-12-25"
+    "exportedOn": "2026-12-26"
   },
   "areaContext": {
     "measure": "population-age-0-14",
