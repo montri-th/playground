@@ -1,0 +1,67 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 8,
+ "groups": {
+  "PGB-002": {
+   "group": "HarborLand Group",
+   "th": "ฮาร์เบอร์แลนด์ กรุ๊ป",
+   "basis": "other page",
+   "source": "harborlandgroup.com",
+   "url": "https://harborlandgroup.com/"
+  },
+  "PGB-003": {
+   "group": "AEON",
+   "th": "อิออน",
+   "basis": "annual report",
+   "source": "AEON Fantasy Thailand",
+   "url": "https://aeonfantasy.co.th/"
+  },
+  "PGB-005": {
+   "group": "AEON",
+   "th": "อิออน",
+   "basis": "other page",
+   "source": "fantasy.co.jp",
+   "url": "https://www.fantasy.co.jp/company/wp-content/uploads/2024/03/202402_store_pr.pdf#page=1"
+  },
+  "PGB-006": {
+   "group": "AEON",
+   "th": "อิออน",
+   "basis": "news",
+   "source": "Marketeer",
+   "url": "https://marketeeronline.co/archives/450323"
+  },
+  "PGB-011": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "workpointtv.com",
+   "url": "https://www.workpointtv.com/news/special-report/NRFNYZRLf"
+  },
+  "PGB-141": {
+   "group": "Major Cineplex Group",
+   "th": "เมเจอร์ ซีนีเพล็กซ์ กรุ้ป",
+   "basis": "annual report",
+   "source": "Major Cineplex Group – 56-1 One Report",
+   "url": "https://major.listedcompany.com/misc/one-report/major-or2023-en.pdf#page=28"
+  },
+  "PGB-EXT-ca672ecba7746c": {
+   "group": "AEON",
+   "th": "อิออน",
+   "basis": "official page",
+   "source": "AEON Fantasy",
+   "url": "https://www.fantasy.co.jp/company/wp-content/uploads/2025/03/final_2025_3_5_world_stores.pdf#page=1"
+  },
+  "PGB-R5I-32e9cb29ebe455": {
+   "group": "Playmondo Group",
+   "th": "เพลย์มอนโด กรุ๊ป",
+   "basis": "other page",
+   "source": "nationthailand.com",
+   "url": "https://www.nationthailand.com/pr-news/pr-news/40048511"
+  }
+ }
+}
