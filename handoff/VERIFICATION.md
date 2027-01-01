@@ -1,4 +1,6 @@
-# Verification record — release 0.3.11 (2027-01-01)
+# Verification record — release 0.3.12 (2027-01-01)
+
+**Release 0.3.12 (2027-01-01, cache tag `20270101-r4`):** The round of January gives 137 more places a point: 273 → 410 of 574, so they open on the map and count for the neighbourhoods. citymeter-shell 0.15.0. A map that cannot start says why in plain words, a part of the page whose files a site does not hold leaves itself out, the market section says where a register does not reach, and a new block in it lists what opens, grows or closes near the place, each row with its year and the page it was read from. This demo's own tests pass.
 
 **Release 0.3.11 (2027-01-01, cache tag `20270101-r1`):** citymeter-shell 0.14.0. Where the page is published its register arrives in parts: the whole country at once, with every point to about a kilometre, and the exact point and the sources of a place when a reader looks at its province. A place opens on its exact point as before, and every count, name and link is the same. The line under the answer that says use is counted also names the page of terms of use of the data. This demo's own tests pass.
 
@@ -26,7 +28,7 @@
 
 - `npm test`: 214 pass, 0 fail (run 2026-12-25 on the generated repository).
 - `check-new-demo.mjs` of the demo hub: every check passes (files, shell, discovery, languages, versions, identity, trend, trend-files, hygiene, campus, budget). It was run from a copy of the hub whose starter names citymeter-shell 0.8.0, beside a demo that carries that shell: the hub's own starter names 0.7.8 until the shell is released to the family, and its `shell` check stops on this release until then.
-- Data: the page's default view holds every listing of the export (574); 306 of them pass the sheet's count rule. The sheet was read on 2026-12-26; the export's SHA-256 is `558bdc773876dde3d3d0e0e6786aaf9c4cf57534802b8f7fb8386b9b47b1b125`.
+- Data: the page's default view holds every listing of the export (574); 306 of them pass the sheet's count rule. The sheet was read on 2026-12-26; the export's SHA-256 is `102b4151779f33349d61f717600435f28108bee993211cceebe42623bbd3c276`.
 - Brand marks: 260 of 280 brands; every file used has the SHA-256 the research register records for that brand id, and the bytes in the sprite have the SHA-256 the manifest records.
 - Contact data: no published file carries a telephone number, an e-mail address or a LINE account, read percent-decoded too; 10 source links are withheld for that reason.
 
